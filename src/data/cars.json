@@ -10,10 +10,8 @@
     "transmission": "Automatic",
     "engine": "1.5 TSI 150 HP",
     "color": "White",
-    "description": "Well-maintained Golf 8 with full service history. Ideal city and highway car with modern assist systems.",
-    "images": [
-      "/cars/1.jpg"
-    ]
+    "description": "Pažljivo održavan Golf 8 s punom servisnom poviješću. Idealan za grad i autocestu, s modernim sustavima pomoći vozaču.",
+    "images": ["/cars/1.jpg"]
   },
   {
     "id": "2",
@@ -26,10 +24,8 @@
     "transmission": "Automatic",
     "engine": "2.0 d 190 HP",
     "color": "Black",
-    "description": "Elegant BMW 3 Series diesel with strong torque and premium interior. Perfect for longer trips.",
-    "images": [
-      "/cars/2.jpg"
-    ]
+    "description": "Elegantna BMW serija 3 dizel s jakim momentom i vrhunskim unutrašnjim prostorom. Odlična za duge relacije.",
+    "images": ["/cars/2.jpg"]
   },
   {
     "id": "3",
@@ -42,10 +38,8 @@
     "transmission": "Automatic",
     "engine": "2.0 TDI 190 HP",
     "color": "Grey",
-    "description": "Spacious A4 Avant with quattro and virtual cockpit. Great family estate in excellent condition.",
-    "images": [
-      "/cars/3.jpg"
-    ]
+    "description": "Prostrani A4 Avant s quattro pogonom i virtualnim kokpitom. Odličan obiteljski karavan u vrlo dobrom stanju.",
+    "images": ["/cars/3.jpg"]
   },
   {
     "id": "4",
@@ -58,10 +52,8 @@
     "transmission": "Manual",
     "engine": "1.5 TSI 150 HP",
     "color": "Blue",
-    "description": "Almost-new Octavia with low mileage. Huge boot, efficient engine, and practical equipment.",
-    "images": [
-      "/cars/4.jpg"
-    ]
+    "description": "Gotovo novo vozilo s malom kilometražom. Veliki prtljažnik, ekonomičan motor i praktična oprema.",
+    "images": ["/cars/4.jpg"]
   },
   {
     "id": "5",
@@ -74,10 +66,8 @@
     "transmission": "Automatic",
     "engine": "1.8 Hybrid 122 HP",
     "color": "Silver",
-    "description": "Reliable Toyota hybrid with very low fuel consumption. Ideal daily driver for Zagreb traffic.",
-    "images": [
-      "/cars/5.jpg"
-    ]
+    "description": "Pouzdana Toyota hibrid s vrlo niskom potrošnjom. Idealna za svakodnevnu vožnju u zagrebačkoj gužvi.",
+    "images": ["/cars/5.jpg"]
   },
   {
     "id": "6",
@@ -90,10 +80,8 @@
     "transmission": "Automatic",
     "engine": "2.0 d 194 HP",
     "color": "Silver",
-    "description": "Comfortable C-Class with MBUX and advanced safety package. Serviced at authorised workshop.",
-    "images": [
-      "/cars/6.jpg"
-    ]
+    "description": "Udobna C-klasa s MBUX sustavom i naprednim sigurnosnim paketom. Servisirano u ovlaštenom servisu.",
+    "images": ["/cars/6.jpg"]
   },
   {
     "id": "7",
@@ -106,10 +94,8 @@
     "transmission": "Manual",
     "engine": "1.0 TCe 100 HP",
     "color": "Red",
-    "description": "Compact and economical Clio — perfect first car or city runabout with modern looks.",
-    "images": [
-      "/cars/7.jpg"
-    ]
+    "description": "Kompaktan i ekonomičan Clio — odličan prvi automobil ili gradska zvijerica s modernim izgledom.",
+    "images": ["/cars/7.jpg"]
   },
   {
     "id": "8",
@@ -122,10 +108,8 @@
     "transmission": "Automatic",
     "engine": "1.6 T-GDI Hybrid 230 HP",
     "color": "Green",
-    "description": "Popular Tucson hybrid SUV with strong warranty remaining. Spacious, safe, and efficient.",
-    "images": [
-      "/cars/8.jpg"
-    ]
+    "description": "Popularni Tucson hibrid s preostalom tvorničkom garancijom. Prostran, siguran i učinkovit SUV.",
+    "images": ["/cars/8.jpg"]
   },
   {
     "id": "9",
@@ -138,10 +122,8 @@
     "transmission": "Automatic",
     "engine": "1.5 BlueHDi 130 HP",
     "color": "Grey",
-    "description": "Stylish French SUV with i-Cockpit and generous equipment. Great value crossover.",
-    "images": [
-      "/cars/9.jpg"
-    ]
+    "description": "Stilski francuski SUV s i-Cockpitom i bogatom opremom. Izvrsna vrijednost za novac u klasi crossovera.",
+    "images": ["/cars/9.jpg"]
   },
   {
     "id": "10",
@@ -154,10 +136,8 @@
     "transmission": "Automatic",
     "engine": "Electric RWD 283 HP",
     "color": "White",
-    "description": "Fully electric Model 3 with Autopilot hardware. Low running costs and instant acceleration.",
-    "images": [
-      "/cars/10.jpg"
-    ]
+    "description": "Potpuno električni Model 3 s Autopilot hardverom. Niski troškovi vožnje i trenutna akceleracija.",
+    "images": ["/cars/10.jpg"]
   },
   {
     "id": "11",
@@ -170,10 +150,8 @@
     "transmission": "Manual",
     "engine": "1.0 EcoBoost 125 HP",
     "color": "Blue",
-    "description": "Fun-to-drive Focus with solid chassis and affordable ownership. Recently serviced.",
-    "images": [
-      "/cars/11.jpg"
-    ]
+    "description": "Focus koji veseli u vožnji — čvrst šasija i pristupačno održavanje. Nedavno servisirano.",
+    "images": ["/cars/11.jpg"]
   },
   {
     "id": "12",
@@ -186,9 +164,7 @@
     "transmission": "Automatic",
     "engine": "1.6 T-GDI Hybrid 230 HP",
     "color": "Black",
-    "description": "Nearly new Sportage hybrid with remaining factory warranty. Top trim with panoramic roof.",
-    "images": [
-      "/cars/12.jpg"
-    ]
+    "description": "Gotovo novo Sportage hibrid s preostalom tvorničkom garancijom. Vrhunska oprema uključujući panoramski krov.",
+    "images": ["/cars/12.jpg"]
   }
 ]

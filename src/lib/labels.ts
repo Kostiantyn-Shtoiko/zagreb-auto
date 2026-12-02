@@ -18,3 +18,13 @@ export const bodyLabel: Record<BodyType, string> = {
   hatchback: "Hatchback",
   wagon: "Karavan",
 };
+
+export const colorLabel: Record<string, string> = {
+  White: "Bijela",
+  Black: "Crna",
+  Grey: "Siva",
+  Silver: "Srebrna",
+  Blue: "Plava",
+  Red: "Crvena",
+  Green: "Zelena",
+};

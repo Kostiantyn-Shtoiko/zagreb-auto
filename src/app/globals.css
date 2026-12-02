@@ -215,3 +215,49 @@ body {
     white-space: normal;
   }
 }
+
+.car-gallery-nav {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: flex;
+  height: 2.5rem;
+  width: 2.5rem;
+  translate: 0 -50%;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(37, 55, 46, 0.72);
+  color: #f4f0e5;
+  font-size: 1.5rem;
+  line-height: 1;
+  backdrop-filter: blur(6px);
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.car-gallery-nav:hover {
+  background: rgba(213, 239, 145, 0.95);
+  color: #273022;
+  transform: translateY(-50%) scale(1.05);
+}
+
+.car-gallery-nav--prev {
+  left: 0.75rem;
+}
+
+.car-gallery-nav--next {
+  right: 0.75rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .car-gallery-nav:hover {
+    transform: translateY(-50%);
+  }
+
+  .car-spec-card {
+    transition: none;
+  }
+}
