@@ -1,0 +1,14 @@
+/**
+ * Brand and contact live here so the name can be swapped in one place.
+ * Contact lines are the ones already stored in the project.
+ */
+export const site = {
+  name: "Zagreb Motor Club",
+  mark: "ZM",
+  city: "Zagreb, Hrvatska",
+  address: "Ilica 242, 10000 Zagreb",
+  phone: "+385 1 234 5678",
+  phoneHref: "tel:+38512345678",
+  email: "info@zagrebauto.hr",
+  hours: "Pon–pet 08:00–18:00 · Sub 09:00–14:00",
+} as const;

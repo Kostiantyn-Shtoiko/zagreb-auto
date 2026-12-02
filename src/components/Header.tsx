@@ -3,110 +3,80 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
+import { site } from "@/lib/site";
 
-// Main site navigation links
 const navLinks = [
-  { href: "/", label: "Home" },
-  { href: "/cars", label: "Catalog" },
-  { href: "/about", label: "About us" },
-  { href: "/contact", label: "Contact" },
+  { href: "/cars", label: "Automobili" },
+  { href: "/about", label: "O nama" },
+  { href: "/contact", label: "Kontakt" },
 ];
 
-/**
- * Dark header with logo, nav links, language switch (placeholder),
- * and a mobile hamburger menu.
- */
 export default function Header() {
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
-  // Placeholder only — real i18n comes later
-  const [lang, setLang] = useState<"HR" | "EN">("EN");
 
   return (
-    <header className="bg-slate-900 text-white">
-      <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
-        {/* Brand / logo */}
-        <Link href="/" className="text-xl font-bold tracking-tight">
-          Zagreb<span className="text-blue-400">Auto</span>
-        </Link>
+    <header className="relative z-40 mx-auto flex max-w-[1160px] items-center justify-between gap-3 bg-paper/90 px-4 py-4 backdrop-blur-md sm:px-6">
+      <Link href="/" className="flex items-center gap-2.5 font-serif text-sm font-extrabold tracking-[-0.06em] sm:text-base">
+        <span className="grid h-8 w-8 place-items-center rounded-full bg-forest text-xs font-bold text-lime">
+          {site.mark}
+        </span>
+        <span className="max-[359px]:hidden">{site.name.toUpperCase()}</span>
+      </Link>
 
-        {/* Desktop navigation */}
-        <nav className="hidden items-center gap-6 md:flex">
-          {navLinks.map((link) => (
+      <nav className="hidden items-center gap-7 md:flex" aria-label="Glavna navigacija">
+        {navLinks.map((link) => {
+          const active = pathname === link.href;
+          return (
             <Link
               key={link.href}
               href={link.href}
-              className={`text-sm font-medium transition-colors hover:text-blue-400 ${
-                pathname === link.href ? "text-blue-400" : "text-slate-200"
+              aria-current={active ? "page" : undefined}
+              className={`text-xs font-semibold transition hover:opacity-100 ${
+                active ? "opacity-100" : "opacity-70"
               }`}
             >
               {link.label}
             </Link>
-          ))}
+          );
+        })}
+      </nav>
 
-          {/* Language switch placeholder */}
-          <div className="ml-2 flex overflow-hidden rounded border border-slate-600 text-xs">
-            <button
-              type="button"
-              onClick={() => setLang("HR")}
-              className={`px-2 py-1 ${lang === "HR" ? "bg-blue-600 text-white" : "text-slate-300"}`}
-            >
-              HR
-            </button>
-            <button
-              type="button"
-              onClick={() => setLang("EN")}
-              className={`px-2 py-1 ${lang === "EN" ? "bg-blue-600 text-white" : "text-slate-300"}`}
-            >
-              EN
-            </button>
-          </div>
-        </nav>
-
-        {/* Mobile menu button */}
+      <div className="flex items-center gap-2">
+        <Link
+          href="/contact"
+          className="inline-flex items-center gap-2 rounded-full border border-[#6f766b] px-3 py-2.5 text-[10px] font-bold whitespace-nowrap transition duration-200 hover:-translate-y-0.5 active:scale-[0.98] sm:px-4 sm:text-xs"
+        >
+          <span className="sm:hidden">Razgled</span>
+          <span className="hidden sm:inline">Dogovorite razgled</span>
+          <span aria-hidden="true">↗</span>
+        </Link>
         <button
           type="button"
-          className="md:hidden"
-          aria-label="Toggle menu"
+          className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-ink/15 text-lg md:hidden"
+          aria-label={menuOpen ? "Zatvori izbornik" : "Otvori izbornik"}
+          aria-expanded={menuOpen}
           onClick={() => setMenuOpen((open) => !open)}
         >
-          <span className="block h-0.5 w-6 bg-white" />
-          <span className="mt-1.5 block h-0.5 w-6 bg-white" />
-          <span className="mt-1.5 block h-0.5 w-6 bg-white" />
+          {menuOpen ? "✕" : "☰"}
         </button>
       </div>
 
-      {/* Mobile dropdown */}
       {menuOpen && (
-        <nav className="border-t border-slate-700 px-4 py-3 md:hidden">
+        <nav
+          className="absolute top-[4.5rem] right-4 left-4 z-30 rounded-2xl border border-ink/10 bg-paper p-4 shadow-lg md:hidden"
+          aria-label="Mobilna navigacija"
+        >
           {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
               onClick={() => setMenuOpen(false)}
-              className={`block py-2 text-sm font-medium ${
-                pathname === link.href ? "text-blue-400" : "text-slate-200"
-              }`}
+              className="block py-2 font-serif text-2xl tracking-tight"
             >
               {link.label}
             </Link>
           ))}
-          <div className="mt-2 flex overflow-hidden rounded border border-slate-600 text-xs w-fit">
-            <button
-              type="button"
-              onClick={() => setLang("HR")}
-              className={`px-2 py-1 ${lang === "HR" ? "bg-blue-600" : "text-slate-300"}`}
-            >
-              HR
-            </button>
-            <button
-              type="button"
-              onClick={() => setLang("EN")}
-              className={`px-2 py-1 ${lang === "EN" ? "bg-blue-600" : "text-slate-300"}`}
-            >
-              EN
-            </button>
-          </div>
         </nav>
       )}
     </header>

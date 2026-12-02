@@ -3,6 +3,7 @@
 
 export type FuelType = "Petrol" | "Diesel" | "Hybrid" | "Electric";
 export type Transmission = "Manual" | "Automatic";
+export type BodyType = "sedan" | "suv" | "hatchback" | "wagon";
 
 export interface Car {
   id: string;
@@ -13,6 +14,7 @@ export interface Car {
   mileage: number; // kilometres
   fuelType: FuelType;
   transmission: Transmission;
+  bodyType: BodyType;
   engine: string;
   color: string;
   description: string;

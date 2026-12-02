@@ -1,42 +1,40 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { DM_Sans, Manrope } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import { site } from "@/lib/site";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
+const dmSans = DM_Sans({
+  variable: "--font-dm",
+  subsets: ["latin", "latin-ext"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const manrope = Manrope({
+  variable: "--font-manrope",
+  subsets: ["latin", "latin-ext"],
 });
 
-// Default SEO for every page (individual pages can override title/description)
 export const metadata: Metadata = {
   title: {
-    default: "ZagrebAuto | New & Used Cars in Zagreb",
-    template: "%s | ZagrebAuto",
+    default: `${site.name} | Prodaja automobila u Zagrebu`,
+    template: `%s | ${site.name}`,
   },
   description:
-    "Buy new and used cars in Zagreb, Croatia. Transparent pricing, verified history, and local service you can trust.",
+    "Prodaja rabljenih automobila u Zagrebu. Cijene u eurima, kupnja u vlasništvo, bez najma.",
 };
 
-/**
- * Root layout — wraps every page with Header + Footer.
- * children = the page content for the current route.
- */
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
+      lang="hr"
+      className={`${dmSans.variable} ${manrope.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-white text-slate-900">
+      <body className="relative flex min-h-full flex-col bg-paper text-ink">
         <Header />
-        <main className="flex-1">{children}</main>
+        <main className="mx-auto w-full max-w-[1160px] flex-1 px-4 sm:px-6">
+          {children}
+        </main>
         <Footer />
       </body>
     </html>
