@@ -1,0 +1,206 @@
+[
+  {
+    "id": "1",
+    "brand": "Volkswagen",
+    "model": "Golf 8",
+    "year": 2022,
+    "price": 22900,
+    "mileage": 42000,
+    "fuelType": "Petrol",
+    "transmission": "Automatic",
+    "engine": "1.5 TSI 150 HP",
+    "color": "White",
+    "description": "Well-maintained Golf 8 with full service history. Ideal city and highway car with modern assist systems.",
+    "images": [
+      "https://placehold.co/800x600/1e293b/ffffff/png?text=VW+Golf+8",
+      "https://placehold.co/800x600/334155/ffffff/png?text=Golf+Interior"
+    ]
+  },
+  {
+    "id": "2",
+    "brand": "BMW",
+    "model": "320d",
+    "year": 2021,
+    "price": 31500,
+    "mileage": 58000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "engine": "2.0 d 190 HP",
+    "color": "Black",
+    "description": "Elegant BMW 3 Series diesel with strong torque and premium interior. Perfect for longer trips.",
+    "images": [
+      "https://placehold.co/800x600/0f172a/ffffff/png?text=BMW+320d",
+      "https://placehold.co/800x600/1e293b/ffffff/png?text=BMW+Interior"
+    ]
+  },
+  {
+    "id": "3",
+    "brand": "Audi",
+    "model": "A4 Avant",
+    "year": 2020,
+    "price": 27900,
+    "mileage": 71000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "engine": "2.0 TDI 190 HP",
+    "color": "Grey",
+    "description": "Spacious A4 Avant with quattro and virtual cockpit. Great family estate in excellent condition.",
+    "images": [
+      "https://placehold.co/800x600/475569/ffffff/png?text=Audi+A4+Avant",
+      "https://placehold.co/800x600/64748b/ffffff/png?text=A4+Interior"
+    ]
+  },
+  {
+    "id": "4",
+    "brand": "Škoda",
+    "model": "Octavia",
+    "year": 2023,
+    "price": 24900,
+    "mileage": 18000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "engine": "1.5 TSI 150 HP",
+    "color": "Blue",
+    "description": "Almost-new Octavia with low mileage. Huge boot, efficient engine, and practical equipment.",
+    "images": [
+      "https://placehold.co/800x600/1d4ed8/ffffff/png?text=Skoda+Octavia",
+      "https://placehold.co/800x600/2563eb/ffffff/png?text=Octavia+Interior"
+    ]
+  },
+  {
+    "id": "5",
+    "brand": "Toyota",
+    "model": "Corolla Hybrid",
+    "year": 2022,
+    "price": 23900,
+    "mileage": 35000,
+    "fuelType": "Hybrid",
+    "transmission": "Automatic",
+    "engine": "1.8 Hybrid 122 HP",
+    "color": "Silver",
+    "description": "Reliable Toyota hybrid with very low fuel consumption. Ideal daily driver for Zagreb traffic.",
+    "images": [
+      "https://placehold.co/800x600/64748b/ffffff/png?text=Toyota+Corolla",
+      "https://placehold.co/800x600/94a3b8/ffffff/png?text=Corolla+Interior"
+    ]
+  },
+  {
+    "id": "6",
+    "brand": "Mercedes-Benz",
+    "model": "C 220 d",
+    "year": 2019,
+    "price": 26800,
+    "mileage": 89000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "engine": "2.0 d 194 HP",
+    "color": "Silver",
+    "description": "Comfortable C-Class with MBUX and advanced safety package. Serviced at authorised workshop.",
+    "images": [
+      "https://placehold.co/800x600/334155/ffffff/png?text=Mercedes+C220",
+      "https://placehold.co/800x600/475569/ffffff/png?text=MB+Interior"
+    ]
+  },
+  {
+    "id": "7",
+    "brand": "Renault",
+    "model": "Clio",
+    "year": 2021,
+    "price": 12900,
+    "mileage": 48000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "engine": "1.0 TCe 100 HP",
+    "color": "Red",
+    "description": "Compact and economical Clio — perfect first car or city runabout with modern looks.",
+    "images": [
+      "https://placehold.co/800x600/b91c1c/ffffff/png?text=Renault+Clio",
+      "https://placehold.co/800x600/dc2626/ffffff/png?text=Clio+Interior"
+    ]
+  },
+  {
+    "id": "8",
+    "brand": "Hyundai",
+    "model": "Tucson",
+    "year": 2023,
+    "price": 32900,
+    "mileage": 22000,
+    "fuelType": "Hybrid",
+    "transmission": "Automatic",
+    "engine": "1.6 T-GDI Hybrid 230 HP",
+    "color": "Green",
+    "description": "Popular Tucson hybrid SUV with strong warranty remaining. Spacious, safe, and efficient.",
+    "images": [
+      "https://placehold.co/800x600/166534/ffffff/png?text=Hyundai+Tucson",
+      "https://placehold.co/800x600/15803d/ffffff/png?text=Tucson+Interior"
+    ]
+  },
+  {
+    "id": "9",
+    "brand": "Peugeot",
+    "model": "3008",
+    "year": 2020,
+    "price": 19900,
+    "mileage": 76000,
+    "fuelType": "Diesel",
+    "transmission": "Automatic",
+    "engine": "1.5 BlueHDi 130 HP",
+    "color": "Grey",
+    "description": "Stylish French SUV with i-Cockpit and generous equipment. Great value crossover.",
+    "images": [
+      "https://placehold.co/800x600/57534e/ffffff/png?text=Peugeot+3008",
+      "https://placehold.co/800x600/78716c/ffffff/png?text=3008+Interior"
+    ]
+  },
+  {
+    "id": "10",
+    "brand": "Tesla",
+    "model": "Model 3",
+    "year": 2021,
+    "price": 28900,
+    "mileage": 61000,
+    "fuelType": "Electric",
+    "transmission": "Automatic",
+    "engine": "Electric RWD 283 HP",
+    "color": "White",
+    "description": "Fully electric Model 3 with Autopilot hardware. Low running costs and instant acceleration.",
+    "images": [
+      "https://placehold.co/800x600/e2e8f0/0f172a/png?text=Tesla+Model+3",
+      "https://placehold.co/800x600/cbd5e1/0f172a/png?text=Model+3+Interior"
+    ]
+  },
+  {
+    "id": "11",
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2019,
+    "price": 11500,
+    "mileage": 95000,
+    "fuelType": "Petrol",
+    "transmission": "Manual",
+    "engine": "1.0 EcoBoost 125 HP",
+    "color": "Blue",
+    "description": "Fun-to-drive Focus with solid chassis and affordable ownership. Recently serviced.",
+    "images": [
+      "https://placehold.co/800x600/1e3a8a/ffffff/png?text=Ford+Focus",
+      "https://placehold.co/800x600/1e40af/ffffff/png?text=Focus+Interior"
+    ]
+  },
+  {
+    "id": "12",
+    "brand": "Kia",
+    "model": "Sportage",
+    "year": 2024,
+    "price": 35500,
+    "mileage": 8000,
+    "fuelType": "Hybrid",
+    "transmission": "Automatic",
+    "engine": "1.6 T-GDI Hybrid 230 HP",
+    "color": "Black",
+    "description": "Nearly new Sportage hybrid with remaining factory warranty. Top trim with panoramic roof.",
+    "images": [
+      "https://placehold.co/800x600/111827/ffffff/png?text=Kia+Sportage",
+      "https://placehold.co/800x600/1f2937/ffffff/png?text=Sportage+Interior"
+    ]
+  }
+]
